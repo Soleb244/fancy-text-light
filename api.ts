@@ -173,5 +173,12 @@ namespace fancyText {
     //% blockIdentity="fancyText.__fontPicker"
     //% fixedInstance
     export const smallArcade: fancyText.BaseFont = new LegacyFont(image.font5);
+
+
+
+
+
+    export function getDefaultFont(text: string) {
+        return new fancyText.LegacyFont(image.getFontForText(text));
     }
 }

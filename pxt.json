@@ -1,6 +1,9 @@
 {
     "name": "arcade-fancy-text",
     "version": "0.2.2",
+    "dependencies": {
+        "device": "*"
+    },
     "files": [
         "docs/animate-at-speed.md",
         "docs/animate-for-time.md",
@@ -26,7 +29,6 @@
         "font.ts",
         "parse.ts",
         "draw.ts",
-        "sprite.ts",
         "api.ts",
         "built-fonts/art-deco-11-font.ts",
         "built-fonts/bold-sans-7-font.ts",
@@ -52,11 +54,13 @@
     "testFiles": [
         "test.ts"
     ],
+    "testDependencies": {},
+    "targetVersions": {
+        "target": "4.1.34",
+        "targetId": "arcade"
+    },
     "supportedTargets": [
         "arcade"
     ],
-    "dependencies": {
-        "device": "*"
-    },
-    "testDependencies": {}
+    "preferredEditor": "tsprj"
 }
