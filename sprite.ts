@@ -1,8 +1,5 @@
-namespace SpriteKind {
-    export const FancyText = SpriteKind.create();
-}
-
 namespace fancyText {
+    /*
     class FancyTextState {
         sprites: TextSprite[]
 
@@ -385,6 +382,7 @@ namespace fancyText {
             return this.lines;
         }
     }
+    */
 
     class AnimationState {
         protected timer: number;
