@@ -173,10 +173,5 @@ namespace fancyText {
     //% blockIdentity="fancyText.__fontPicker"
     //% fixedInstance
     export const smallArcade: fancyText.BaseFont = new LegacyFont(image.font5);
-
-    function assertTextSprite(sprite: Sprite) {
-        if (!(sprite instanceof TextSprite)) {
-            throw "Using TextSprite functions on a non TextSprite Sprite is not supported.";
-        }
     }
 }
